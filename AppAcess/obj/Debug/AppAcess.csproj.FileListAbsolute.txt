@@ -1,0 +1,11 @@
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.csproj.AssemblyReference.cache
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.Form1.resources
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.Properties.Resources.resources
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.csproj.GenerateResource.cache
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.csproj.CoreCompileInputs.cache
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\bin\Debug\AppAcess.exe.config
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\bin\Debug\AppAcess.exe
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\bin\Debug\AppAcess.pdb
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.exe
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.pdb
+C:\Users\baupe\OneDrive\Escritorio\AppAcess\AppAcess\obj\Debug\AppAcess.exe.config
